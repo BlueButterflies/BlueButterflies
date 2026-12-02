@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Siyana 
-- 🔭 I Right now, I am working on my project, which is in the pre-launch phase.
+- 🔭 I am currently working on my projects: one is in the pre-launch phase, and the other is an open-source project <a href="https://github.com/BlueButterflies/learnlanguagesforkids" target="_blank">Learn languages for kids</a>
 
  <h1><span style="color: #000080;">Voxa</span><span style="color: #FF5F1F;">Fix</span></h1>
 
@@ -25,7 +25,7 @@ Most service workflows are fragmented across phone calls, calendars, messages, p
 | Find professionals, compare quotes, book and pay | Manage quotes, jobs, calendars, earnings, and records | Coordinate employees, dispatch, availability, fleet activity, and company operations |
 
 - 🌐 I helped translate the Github site <a href="https://opensource.guide" target="_blank">opensource.guide</a> into <a href="https://opensource.guide/bg/" target="_blank">Bulgarian</a> and
-<a href="https://opensource.guide/it/" target="_blank">Italian</a>
+<a href="https://opensource.guide/it/" target="_blank">Italian</a> , <a href="https://github.com/nayafia/lemonade-stand" target="_blank">lemonade-stand</a> into bulgarian language <a href="https://bluebutterflies.github.io/HowToPaidFromOpenSource-/" target="_blank">HowToPaidFromOpenSource</a>
 
 - 📫 How to reach me in my website <a href="https://szwebdeveloper.netlify.app/" target="_blank">szwebdeveloper</a>
 
